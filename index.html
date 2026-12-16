@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exam cheating Calculator</title>
+     <!-- Full mini-coi link so worker input() pauses cleanly -->
+    <script src="https://unpkg.com/mini-coi" scope="./"></script>
+    <!-- Load PyScript CSS and JavaScript -->
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.11.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.11.1/core.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+        }
+    </style>
+</head>
+<body>
+    <h1> 📐 Exam cheating Calculator 🔢 </h1>
+    <p> Click inside the black terminal box below to type your answers!</p>
+
+    <!-- Run your exact Python file in an interactive web terminal -->
+    <script type="py" src="./calculaator.py" terminal worker></script>
+
+     <!-- Share This App QR Code Section -->
+    <div class="share-box">
+        <h2>📱 Share This App With a Friend!</h2>
+        <p>Point a phone or tablet camera at this QR code to open the exam cheating calculator:</p>
+        <img src="./animal_calculator_qr.png" alt="QR Code to open the exam cheating calculator ">
+    </div>
+</body>
+</html>
