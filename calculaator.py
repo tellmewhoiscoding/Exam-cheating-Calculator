@@ -4,9 +4,9 @@ import math
 print("rn, means random number.")
 
 while True:
-    num1 = float(input("what number do you want your first value to be: "))
-    num2 = float(input("what number do you want your second value to be: "))
-    oporater = str(input("what do you want your operator:-, /, +, *, <, >, %, ^, rn, sqrt, log, mod, cos, abs, floor, ceiling, sin, tan \n asin, atan, acos,In, digits of pie:  ")).lower().strip()
+    num1 = float(await input("what number do you want your first value to be: "))
+    num2 = float(await input("what number do you want your second value to be: "))
+    oporater = str(await input("what do you want your operator:-, /, +, *, <, >, %, ^, rn, sqrt, log, mod, cos, abs, floor, ceiling, sin, tan \n asin, atan, acos,In, digits of pie:  ")).lower().strip()
     if oporater == "<":
         print(num1 < num2)
     elif oporater == "digits of pie":
@@ -56,7 +56,7 @@ while True:
         print("that was not an answer.")
 
     while True:
-        answer = str(input("do you want to continue: yes | y, no | n: ")).lower().strip()
+        answer = str(await input("do you want to continue: yes | y, no | n: ")).lower().strip()
         if answer == "yes" or answer == "y":
             print("alright")
             break
